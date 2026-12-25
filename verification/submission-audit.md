@@ -38,7 +38,7 @@ Notebook outputs และ `results.json`/CSV เป็นแหล่งอ้�
 | เวลาจากรอบอ้างอิง HGB1.827s/5.55ms;RF5.944/15.51;kNNlog1.161/3.30;Linearlog.026/4.10 | Notebook12,clo4.csv,README,รายงาน10.1/ข้อความ,สไลด์14,overview12 | ตรง | อัปเดตทั้งตารางและข้อความ; medianlatency30ครั้ง; เวลาขึ้นกับเครื่อง |
 | cliptest15แถว;MAEก่อนclip91.64670/หลัง91.46262;CVก่อนclip | Notebook13.1,README,รายงาน11.1,สไลด์15/overviewสรุป,บทพูด/Q&A | ตรง | เปิดเผยpolicyต่างกัน ไม่เปลี่ยนCV/modelเดิมเพื่อจับคะแนน |
 | holdoutเดิมเคยใช้หลายrevision;รอบสุดท้ายตรึงconfigurationก่อนประเมิน | Notebook01/02,README,รายงาน11.1,สไลด์15,overviewสรุป,บทพูด15/Q&A | ตรง | ตัดคำtestครั้งเดียว;เปิดเผยความเสี่ยงholdoutซ้ำและเสนอข้อมูลใหม่ |
-| สมาชิก6330300160ชญานิน,6730300591ศุภวิชญ์,6730300850พัฒนเดช | README/ปกรายงาน/สไลด์/บทพูด ใช้ชื่อรหัสเดียวกัน | ตรง | เทียบชื่อและบทบาทA/B/Cครบ;setupchecklistแก้ตามงานที่ทำแล้ว |
+| สมาชิกชญานิน,ศุภวิชญ์,พัฒนเดช | README/ปกรายงาน/สไลด์/บทพูด ใช้ชื่อเดียวกัน | ตรง | เทียบชื่อและบทบาทA/B/Cครบ;setupchecklistแก้ตามงานที่ทำแล้ว |
 | ตาราง5.1scope/5.2features/5.3encoding/5.4folds/5.5rain;11.1test/11.2sensitivity/11.3errors/11.4worst | รายงานและอ้างข้ามไฟล์ | ตรงหลังแก้ | แก้ลำดับcaption/altรูปและreferenceoverview/Q&A |
 
 `table-checks.csv` และ `content-checks.json`: 165 automated checks ผ่านทั้งหมด (การปัดตามจำนวนทศนิยมที่แสดง). ส่วนคำอธิบาย/พารามิเตอร์/ข้อจำกัดในตารางนี้สอบทานกับsourceและoutputsด้วย. `results.json` มีค่าละเอียดและCSVครบทุกหัวข้อ.
